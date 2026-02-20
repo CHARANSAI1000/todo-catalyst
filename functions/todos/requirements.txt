@@ -1,0 +1,12 @@
+zcatalyst-sdk==1.1.0
+fastapi
+uvicorn
+catalyst-sdk
+pydantic
+mangum
+python-jose[cryptography]
+passlib[bcrypt]==4.0.1
+python-multipart
+python-jose 
+passlib 
+python-multipart
